@@ -40,7 +40,7 @@ int main() {
     //calculate total cost
     double totalcost = segments * rateper500miles;
 
-    //output
+    //output.
     cout << "the total cost of shipping is: $" << totalcost << endl;
 
     return 0;
