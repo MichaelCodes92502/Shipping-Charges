@@ -30,7 +30,7 @@ int main() {
         rateper500miles = 2.20;
     } else if (weight <= 10) {
         rateper500miles = 3.70;
-    } else if (weight <= 20) {
+    } else {
         rateper500miles = 4.80;
     }
 
